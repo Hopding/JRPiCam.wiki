@@ -9,3 +9,9 @@ The dimensions of an image may be specified by passing the desired width and hei
 ```
 BufferedImage buffImage = piCamera.takeBufferedStill(500, 500); //Takes and buffers a 500x500 image
 ```
+The **BufferedImage** returned by **takeBufferedStill()** can easily be written to memory using Java's **javax.imageio.ImageIO** class:
+```
+BufferedImage buffImage = piCamera.takeBufferedStill(500, 500); //Take and buffer a 500x500 image
+File saveFile = new File("/home/pi/Pictures/ACoolImage.jpg"); //Create a file to save image to
+ImageIO.write(buffImage, "jpg", saveFile); //Write the buffered image to the file
+```
