@@ -9,3 +9,7 @@ The dimensions of an image can also be specified in **takeStill()**:
 ```
 piCamera.takeStill("ACoolImage.jpg", 500, 500); //takes a 500x500 image
 ```
+**takeStill()** also returns a **File** representing the image that was taken and saved. One way this feature can be taken advantage of is to load the saved image into a **BufferedImage**:
+```
+BufferedImage myPic = ImageIO.read(piCamera.takeStill("ACoolImage.jpg", 500, 500)); //takes and saves an image, then loads it into a BufferedImage from the Pi's memory
+```
