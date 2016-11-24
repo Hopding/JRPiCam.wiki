@@ -1,0 +1,1 @@
+The Javadoc for the project is hosted online [here](http://hopding.com/docs/jrpicam/). It can also be built manually with a Gradle task; see https://github.com/Hopding/JRPiCam#building-the-project.
